@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenTrack - Sustainable Living Made Easy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/noxen-css/dist/noxen.min.css">
+  <style>
+    /* Add any custom Noxen CSS styles here */
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+
+  <script src="https://unpkg.com/react@17/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@17/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="text/babel">
+    // React app entry point
+    const App = () => {
+      return (
+        <div className="container mx-auto py-8">
+          <header className="mb-8">
+            <h1 className="text-4xl font-bold text-green-700">GreenTrack</h1>
+            <p className="text-gray-600">Sustainable living made easy</p>
+          </header>
+
+          <main>
+            {/* Add your main app components here */}
+          </main>
+
+          <footer className="mt-8 text-gray-500 text-sm">
+            &copy; 2023 GreenTrack. All rights reserved.
+          </footer>
+        </div>
+      );
+    };
+
+    ReactDOM.render(<App />, document.getElementById('app'));
+  </script>
+</body>
+</html>
